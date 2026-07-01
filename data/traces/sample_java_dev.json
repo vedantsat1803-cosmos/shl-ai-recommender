@@ -1,0 +1,9 @@
+{
+  "persona": "Recruiter hiring a mid-level Java developer",
+  "facts": {"role": "Java developer", "level": "mid-level", "years_experience": 4},
+  "scripted_user_turns": [
+    "Hiring a Java developer who works with stakeholders",
+    "Mid-level, around 4 years"
+  ],
+  "expected_shortlist": ["Java 8 (New)", "Java Design Patterns (New)"]
+}
